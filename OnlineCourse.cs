@@ -1,0 +1,9 @@
+public class OnlineCourse : Course
+{
+   public OnlineCourse(string t, decimal bp, int h) : base(t, bp, h) {}
+    public override decimal CalculatePrice()
+    {
+        return BasePrice - (BasePrice * 0.10m);
+    }
+
+}
